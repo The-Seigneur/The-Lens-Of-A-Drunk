@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#190d0d">
+  <meta name="description" content="The Lens of a Drunk — a private archive of writings, observations, satire and reflections.">
+  <title>The Lens of a Drunk | The Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=IM+Fell+English:ital@0;1&family=MedievalSharp&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="The Lens of a Drunk home">
+      <span class="brand-mark">✦</span>
+      <span>THE LENS <i>OF A</i> DRUNK</span>
+    </a>
+    <nav>
+      <a href="#archive">The Archive</a>
+      <a href="#about">The Story</a>
+    </nav>
+    <a class="top-note" href="#archive">ENTER THE CELLAR <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-vignette"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> A COLLECTION OF THOUGHTS & TALL TALES <span></span></p>
+        <h1>The Lens<br><em>of a Drunk</em></h1>
+        <div class="ornament"><span></span> ❧ <span></span></div>
+        <p class="hero-copy">A little wine. A wandering mind.<br>And observations best served without apology.</p>
+        <a class="gold-button" href="#archive">UNROLL THE SCROLLS <span>↓</span></a>
+        <p class="hero-whisper">“In vino veritas.” <small>— In wine, truth.</small></p>
+      </div>
+      <div class="hero-side left">EST. IN THE QUIET HOURS</div>
+      <div class="hero-side right">VOL. I · THE PRIVATE PAPERS</div>
+      <div class="hero-bottom"><span>⌘</span> THE CELLAR IS OPEN <span>⌘</span></div>
+    </section>
+
+    <section class="intro-strip" id="about">
+      <div class="intro-symbol">❦</div>
+      <div>
+        <p class="eyebrow dark">A NOTE FROM THE AUTHOR</p>
+        <p class="intro-text">Not every thought deserves a pulpit. Some are better found by candlelight, between a glass of wine and the turning of a page.</p>
+      </div>
+      <div class="intro-seal">PRIVATE<br><b>ARCHIVE</b><br>✦</div>
+    </section>
+
+    <section class="archive-section" id="archive">
+      <div class="section-heading">
+        <p class="eyebrow"><span></span> THE MANUSCRIPT COLLECTION <span></span></p>
+        <h2>The Scroll <em>Chamber</em></h2>
+        <p class="section-subtitle">A growing collection of writings. Choose a scroll, break its seal, and take your time.</p>
+      </div>
+      <div class="archive-tools">
+        <label class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Search the manuscripts..." aria-label="Search writings"></label>
+        <div class="filters" id="filters" aria-label="Filter by category">
+          <button class="filter active" data-filter="All">All writings</button>
+          <button class="filter" data-filter="Satire">Satire</button>
+          <button class="filter" data-filter="Reflections">Reflections</button>
+          <button class="filter" data-filter="Observations">Observations</button>
+          <button class="filter" data-filter="Tales">Tales</button>
+        </div>
+      </div>
+      <div class="archive-meta"><span id="countLabel">1 MANUSCRIPT CATALOGUED</span><span>SELECT A SCROLL TO READ <b>✦</b></span></div>
+      <div class="scroll-grid" id="scrollGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden>No manuscripts found. Try another search, traveller.</div>
+      <div class="archive-foot"><span>✧</span> MORE PAGES SHALL BE WRITTEN <span>✧</span></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-ornament">❧</div>
+    <p class="footer-title">THE LENS <em>OF A</em> DRUNK</p>
+    <p class="footer-line">Written in the margins. Preserved in the cellar.</p>
+    <p class="copyright">© <span id="year"></span> · ALL THOUGHTS RESERVED · BEST READ BY CANDLELIGHT</p>
+  </footer>
+
+  <div class="reader-backdrop" id="reader" aria-hidden="true">
+    <section class="reader-panel" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+      <button class="close-reader" id="closeReader" aria-label="Close manuscript">✕ <span>Close</span></button>
+      <div class="reader-topline"><span>✦ THE PRIVATE PAPERS ✦</span><span id="readerNumber">MANUSCRIPT NO. 001</span></div>
+      <div class="reader-seal">✧</div>
+      <p class="reader-category" id="readerCategory">SATIRE</p>
+      <h2 id="readerTitle">The Lens of a Drunk</h2>
+      <p class="reader-subtitle" id="readerSubtitle"></p>
+      <div class="reader-rule"><span>❦</span></div>
+      <div class="reader-content" id="readerContent"></div>
+      <div class="reader-end">— FINIS —</div>
+      <div class="reader-bottom">THE LENS OF A DRUNK <span>✦</span> END OF MANUSCRIPT</div>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
